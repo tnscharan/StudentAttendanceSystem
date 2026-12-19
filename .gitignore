@@ -1,0 +1,12 @@
+# Compilation outputs
+**/out/
+**/*.class
+
+# IDE and Editor settings
+**/.idea/
+**/.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
